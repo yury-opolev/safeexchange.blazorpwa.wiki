@@ -24,5 +24,7 @@ These are settings needed to be filled out here:
   * **{BACKEND API URL}** - this is backend **Function App URI**, see [THIS](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend) page how to set it up.
   * **{AUTHORITY URL}** - this is URL in format of **`https://login.microsoftonline.com/{TENANT}`**, where **{TENANT}** is your **Tenant ID** in Azure.
   * **{CLIENT ID}** - this is **Azure AD Application ID**, see how to register it [HERE](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend).
-  * **{API SCOPE}** - 
+  * **{API SCOPE}** - this is your **Azure AD Application** exposed scope, see [HERE](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend).
+
+In order for this web interface to be able to access API, backend service (in our case it is **Azure Function App**) needs to be configured to allow **CORS** requests from web interface.
 
