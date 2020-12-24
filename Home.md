@@ -1,3 +1,3 @@
-Welcome to the safeexchange.blazorpwa wiki!
+Welcome to the SafeExchange Web interface wiki!
 
 [How to setup SafeExchange web interface](https://github.com/yury-opolev/safeexchange.blazorpwa/wiki/How-to-setup-SafeExchange-web-interface)
