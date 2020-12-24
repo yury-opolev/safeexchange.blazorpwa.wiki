@@ -27,4 +27,4 @@ These are settings needed to be filled out here:
   * **{API SCOPE}** - this is your **Azure AD Application** exposed scope, see [HERE](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend).
 
 In order for this web interface to be able to access API, backend service (in our case it is **Azure Function App**) needs to be configured to allow **CORS** requests from web interface.
-
+There are many ways to host static sites on Azure. One of them is to use **Azure Storage Account**. Azure Storage V2 has 'Static website' option, so it is possible to build and deploy **SafeExchange.BlazorPWA** solution to local folder, and then to upload to static website **BLOB** container. It is also possible to setup CDN for the static website, and setup custom domain name. As soon as you know **URI** of your static website, please go to your backend **Azure Function App** and add that URI to **'Allowed Origins'** list under **'CORS'** settings.
