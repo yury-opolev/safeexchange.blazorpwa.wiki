@@ -20,9 +20,9 @@ Here is it's content:
 }
 ```
 
-These are settins needed to be filled out here:
-  * **{BACKEND API URL}** - 
-  * **{AUTHORITY URL}** -
-  * **{CLIENT ID}** - 
+These are settings needed to be filled out here:
+  * **{BACKEND API URL}** - this is backend **Function App URI**, see [THIS](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend) page how to set it up.
+  * **{AUTHORITY URL}** - this is URL in format of **`https://login.microsoftonline.com/{TENANT}`**, where **{TENANT}** is your **Tenant ID** in Azure.
+  * **{CLIENT ID}** - this is **Azure AD Application ID**, see how to register it [HERE](https://github.com/yury-opolev/safeexchange/wiki/How-to-setup-Azure-Resources-for-SafeExchange-backend).
   * **{API SCOPE}** - 
 
